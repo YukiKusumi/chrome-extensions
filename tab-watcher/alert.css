@@ -1,0 +1,33 @@
+/*alert.css*/
+.tab-alert {
+    position: fixed;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(45deg, #ff0000, #ff9900, #ffff00);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 999999;
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.6);
+    animation: flash 1s infinite;
+}
+
+.tab-alert button {
+    margin-top: 10px;
+    padding: 6px 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #fff;
+    color: #d00;
+    border: none;
+    border-radius: 6px;
+}
+
+@keyframes flash {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}

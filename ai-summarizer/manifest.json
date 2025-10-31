@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "AI Summarizer",
+  "version": "1.0",
+  "description": "Webページの内容をAIが要約します",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "icons": {
+    "16": "icons/dog_chihuahua_black_tan.png",
+    "48": "icons/dog_chihuahua_black_tan.png",
+    "128": "icons/dog_chihuahua_black_tan.png"
+  }
+}

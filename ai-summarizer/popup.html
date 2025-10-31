@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>AI要約ツール</title>
+    <style>
+        body {
+            width: 600px;
+            height: 400px;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+            padding: 10px;
+        }
+        #result {
+            white-space: pre-wrap;
+            margin-top: 10px;
+            max-height: 300px;
+            overflow-y: auto;
+            line-height: 1.6;
+        }
+        button {
+            font-size: 16px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <label for="addPrompt">プロンプト入力してね</label><br>
+    <textarea style="width: 550px" id="addPrompt" placeholder="要約して〜(Enterで改行可)"></textarea>
+    <button id="summarizeBtn">このページを要約する</button>
+    <div id="result"></div>
+    <script src="popup.js"></script>
+</body>
+</html>
